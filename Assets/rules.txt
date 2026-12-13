@@ -1,0 +1,25 @@
+                         
+#######    ##     ##  ##       ########   #########  ##
+##     ##  ##     ##  ##       ##        ##          ## 
+##     ##  ##     ##  ##       ##        ##
+#######    ##     ##  ##       ########   ########
+##   ##    ##     ##  ##       ##                ##
+##    ##   ##     ##  ##       ##                ##  ##
+##     ##  #########  ######## ########  #########   ##
+
+
+Sokoban, meaning warehouse keeper, are puzzles requiring you 
+to push boxes from one location to another in the least amount 
+of moves possible. The original Sokoban game had 3 simple rules: 
+you can push one box to move it, 
+it is impossible to push two or more boxes together, 
+and it is impossible to pull a box.
+Keyboard:
+^ - up
+v - down
+< - left
+> - right
+enter - restart
+esc - main menu
+Enjoy the game:)
+ 

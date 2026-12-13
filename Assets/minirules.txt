@@ -1,0 +1,10 @@
+You have to move the boxes
+to the green area.
+Keyboard:
+^ - up
+v - down
+< - left
+> - right
+enter - restart
+esc - main menu
+Enjoy the game:)

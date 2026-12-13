@@ -21,4 +21,4 @@ The project was built from scratch and focuses on implementing core game mechani
 
 ## Gameplay Demo
 
-[![Sokoban Gameplay](https://img.youtube.com/vi/VIDEO_ID/0.jpg)](https://youtu.be/eugV5Vm7EUA)
+[![Sokoban Gameplay](https://img.youtube.com/vi/eugV5Vm7EUA/0.jpg)](https://youtu.be/eugV5Vm7EUA)
